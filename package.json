@@ -2,7 +2,7 @@
   "name": "penpot-lucide-icons",
   "description": "Browse and insert Lucide icons into your Penpot designs.",
   "private": true,
-  "version": "0.0.0",
+  "version": "0.0.1",
   "license": "MIT",
   "type": "module",
   "scripts": {
@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "typescript": "^7.0.2",
-    "vite": "^8.3.5"
+    "vite": "^8.4.4"
   },
   "packageManager": "pnpm@12.15.0"
 }
